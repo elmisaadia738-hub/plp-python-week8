@@ -1,0 +1,22 @@
+PERSONAL MINI-TOOLKIT PLAN
+
+Tools
+1. Simple calculator: asks for two numbers and an operation, then displays the result.
+2. To-do list: lets the user add tasks, view the current list, and remove a task; the list changes during the program.
+3. Even-or-odd checker: checks each whole number entered and continues until the user types done.
+
+Exact menu text
+Welcome to your Personal Mini-Toolkit!
+1. Simple calculator
+2. To-do list
+3. Even-or-odd checker
+4. Quit
+Choose an option (1-4):
+
+Concepts used
+- The main while loop keeps showing the menu until Quit is selected.
+- if/elif/else routes menu choices and makes decisions in the tools.
+- The to-do list uses a list that changes with append() and pop().
+- The number checker uses a loop and the modulo operator (%).
+- f-strings format friendly messages and calculator results.
+- try/except handles invalid numeric input without crashing.
